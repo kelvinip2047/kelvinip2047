@@ -18,6 +18,18 @@ Skill set: React(nextjs), React Native, nodejs, express, jest, Firebase, Mysql, 
 <img src="/NaiveAndroid.png" width="50"/>
 </div>
 
+# kcoder.org
+An informational page for private tutoring in AI Prompts Engineering, 
+also knwon as "vibe coding". Check it out
+<a href="https://kcoder.org">here</a>.
+<a href="https://kcoder.org"><img src="/kcoder.png" /></a>
+
+# taigik.guru
+A mini chess game in the theme of taigik, a world entangled by light and darkness, always in balance.
+Featuring multiplayer, with spectators. Check it out
+<a href="https://taigik.guru">here</a>.
+<a href="https://taigik.guru"><img src="/taigik.png" /></a>
+
 # hkmigrate.com
 A free forum for Hong Kong emigrants. Check it out
 <a href="https://hkmigrate.com">here</a>.
