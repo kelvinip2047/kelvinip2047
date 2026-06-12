@@ -1,4 +1,4 @@
-# Kelvin-Ip-Profile
+# Kelvin Ip
 
 Skill set: React(nextjs), React Native, nodejs, express, jest, Firebase, Mysql, tailwindcss, Bootstrap, typescript, javascript, html ,css, native android(Java+xml)
 <div>
