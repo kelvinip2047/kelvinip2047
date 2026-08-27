@@ -46,8 +46,8 @@ href="https://memorytrace.tk">here</a>.
 
 # epicstreets.com
 A medium-sized project using React (Next.js), Mysql. Check it out <a href="https://github.com/kelvinip2047/kelvinip2047/blob/main/epicstreets.md"> here </a>.
-<a href=href="https://github.com/kelvinip2047/kelvinip2047/blob/main/epicstreets.md"><img src="/epicstreets.gif" /></a>
-<a href=href="https://github.com/kelvinip2047/kelvinip2047/blob/main/epicstreets.md"><img src="/epicstreets2.gif" /></a>
+<a href="https://github.com/kelvinip2047/kelvinip2047/blob/main/epicstreets.md"><img src="/epicstreets.gif" /></a>
+<a href="https://github.com/kelvinip2047/kelvinip2047/blob/main/epicstreets.md"><img src="/epicstreets2.gif" /></a>
 
 # websummer.web.app
 A simple project using Bootstrap and native javascript. Check it out <a href="https://github.com/kelvinip2047/kelvinip2047/blob/main/websummer.md"> here </a>.
